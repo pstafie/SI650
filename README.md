@@ -55,4 +55,4 @@ Pooled, blinded relevance judging on a 0/1/2 scale. Philip Stafie judged queries
 
 ## Notes
 
-The parser was frozen before the held-out and supplementary queries were scored. The report was written with help from Claude (see the GenAI description submitted with the project).
+The parser was frozen before the held-out and supplementary queries were scored. 
