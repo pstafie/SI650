@@ -30,6 +30,18 @@ python3 src/score_test.py data/judging/test_top10_from_real_corpus.csv data/judg
 
 Use the 40-query grades file, not an older partial judging sheet. Expected nDCG@10 on the 15 held-out queries: popularity 0.10, BM25 0.28, parser 0.58, parser plus synonyms 0.59. The dense retriever (0.34) is run separately with `src/dense_retrieve.py`; see its docstring.
 
+Confidence intervals (held-out queries):
+
+```
+python3 src/bootstrap_ci.py data/judging/top10_all_systems.csv data/judging/all_grades_40_queries.csv
+```
+
+Hybrid experiment:
+
+```
+python3 src/hybrid.py data/processed/retrieval_corpus.csv dense_positive_top500.csv data/judging/all_grades_40_queries.csv data/judging/top10_all_systems.csv
+```
+
 ## Files
 
 | Path | What it does |
@@ -41,6 +53,8 @@ Use the 40-query grades file, not an older partial judging sheet. Expected nDCG@
 | `src/dense_positive.py` | Dense retrieval on the positive part of each query (used for the hybrid) |
 | `src/pool_new.py`, `src/coverage_all.py`, `src/run_test.py` | Build the judging pools and check that every top-10 result has a grade |
 | `src/score_test.py` | nDCG@10, P@10 and MRR per system from a top-10 file and the graded file |
+| `src/bootstrap_ci.py` | 95% bootstrap confidence intervals and paired differences for nDCG@10 |
+| `src/hybrid.py` | Hybrid of dense retrieval on the positive text plus the parser's exclusions |
 | `src/violation_rate.py` | How often a top-10 result breaks a negation |
 | `src/parser_misses.py`, `src/design_checks.py`, `src/stats.py` | Parser diagnostics, design checks and corpus statistics |
 | `src/demo.py` | Interactive demo |
