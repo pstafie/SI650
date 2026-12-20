@@ -1,0 +1,241 @@
+system,qid,type,ndcg10,recall100,first_rank,neg_query,viol10,rplus10,ep_query,epsat10,parsed_pos,n_neg
+popularity,Q001,negation,0.0,0.2,97,True,0.0,,False,,romance,1
+bm25,Q001,negation,0.0,0.0,206,True,0.1,,False,,romance,1
+bm25_stop,Q001,negation,0.0,0.1,74,True,0.0,,False,,romance,1
+parse_soft,Q001,negation,0.0,0.1,53,True,0.0,,False,,romance,1
+parse_hard,Q001,negation,0.0,0.1,53,True,0.0,,False,,romance,1
+parse_hard_stop,Q001,negation,0.0,0.1,53,True,0.0,,False,,romance,1
+parse_hard_syn,Q001,negation,0.0,0.1,53,True,0.0,,False,,romance,1
+pop_w0.1,Q001,negation,0.0,0.3,47,True,0.0,,False,,romance,1
+pop_w0.2,Q001,negation,0.0,0.3,44,True,0.0,,False,,romance,1
+pop_w0.5,Q001,negation,0.0,0.3,38,True,0.0,,False,,romance,1
+pop_w0.2_stop,Q001,negation,0.0,0.3,44,True,0.0,,False,,romance,1
+pop_w0.2_syn,Q001,negation,0.0,0.3,44,True,0.0,,False,,romance,1
+popularity,Q002,multi-constraint,0.0,0.3181818181818182,13,False,,,True,0.6,short complete satisfying ending,0
+bm25,Q002,multi-constraint,0.0,0.0,512,False,,,True,1.0,short complete satisfying ending,0
+bm25_stop,Q002,multi-constraint,0.0,0.0,303,False,,,True,0.8,short complete satisfying ending,0
+parse_soft,Q002,multi-constraint,0.0,0.0,252,False,,,True,1.0,short complete satisfying ending,0
+parse_hard,Q002,multi-constraint,0.0,0.0,252,False,,,True,1.0,short complete satisfying ending,0
+parse_hard_stop,Q002,multi-constraint,0.0,0.0,252,False,,,True,1.0,short complete satisfying ending,0
+parse_hard_syn,Q002,multi-constraint,0.0,0.0,252,False,,,True,1.0,short complete satisfying ending,0
+pop_w0.1,Q002,multi-constraint,0.0,0.0,213,False,,,True,1.0,short complete satisfying ending,0
+pop_w0.2,Q002,multi-constraint,0.0,0.0,174,False,,,True,1.0,short complete satisfying ending,0
+pop_w0.5,Q002,multi-constraint,0.0,0.045454545454545456,45,False,,,True,1.0,short complete satisfying ending,0
+pop_w0.2_stop,Q002,multi-constraint,0.0,0.0,174,False,,,True,1.0,short complete satisfying ending,0
+pop_w0.2_syn,Q002,multi-constraint,0.0,0.0,174,False,,,True,1.0,short complete satisfying ending,0
+popularity,Q003,multi-constraint,0.0,0.35294117647058826,30,False,,,True,0.3,,0
+bm25,Q003,multi-constraint,0.0,0.0,1100,False,,,True,0.7,,0
+bm25_stop,Q003,multi-constraint,0.0,0.0,1100,False,,,True,0.7,,0
+parse_soft,Q003,multi-constraint,0.0,0.4117647058823529,12,False,,,True,1.0,,0
+parse_hard,Q003,multi-constraint,0.0,0.4117647058823529,12,False,,,True,1.0,,0
+parse_hard_stop,Q003,multi-constraint,0.0,0.4117647058823529,12,False,,,True,1.0,,0
+parse_hard_syn,Q003,multi-constraint,0.0,0.4117647058823529,12,False,,,True,1.0,,0
+pop_w0.1,Q003,multi-constraint,0.0,0.4117647058823529,12,False,,,True,1.0,,0
+pop_w0.2,Q003,multi-constraint,0.0,0.4117647058823529,12,False,,,True,1.0,,0
+pop_w0.5,Q003,multi-constraint,0.0,0.4117647058823529,12,False,,,True,1.0,,0
+pop_w0.2_stop,Q003,multi-constraint,0.0,0.4117647058823529,12,False,,,True,1.0,,0
+pop_w0.2_syn,Q003,multi-constraint,0.0,0.4117647058823529,12,False,,,True,1.0,,0
+popularity,Q004,negation,0.20248323207250624,0.44,2,True,0.0,,False,,,1
+bm25,Q004,negation,0.0,0.04,97,True,0.1,,False,,,1
+bm25_stop,Q004,negation,0.0,0.04,97,True,0.1,,False,,,1
+parse_soft,Q004,negation,0.20248323207250624,0.44,2,True,0.0,,False,,,1
+parse_hard,Q004,negation,0.20248323207250624,0.44,2,True,0.0,,False,,,1
+parse_hard_stop,Q004,negation,0.20248323207250624,0.44,2,True,0.0,,False,,,1
+parse_hard_syn,Q004,negation,0.20248323207250624,0.44,2,True,0.0,,False,,,1
+pop_w0.1,Q004,negation,0.20248323207250624,0.44,2,True,0.0,,False,,,1
+pop_w0.2,Q004,negation,0.20248323207250624,0.44,2,True,0.0,,False,,,1
+pop_w0.5,Q004,negation,0.20248323207250624,0.44,2,True,0.0,,False,,,1
+pop_w0.2_stop,Q004,negation,0.20248323207250624,0.44,2,True,0.0,,False,,,1
+pop_w0.2_syn,Q004,negation,0.20248323207250624,0.44,2,True,0.0,,False,,,1
+popularity,Q005,negation,0.3125291152215463,0.6333333333333333,2,True,0.0,,False,,,1
+bm25,Q005,negation,0.0,0.0,201,True,0.1,,False,,,1
+bm25_stop,Q005,negation,0.0,0.0,201,True,0.1,,False,,,1
+parse_soft,Q005,negation,0.3125291152215463,0.6333333333333333,2,True,0.0,,False,,,1
+parse_hard,Q005,negation,0.3125291152215463,0.6333333333333333,2,True,0.0,,False,,,1
+parse_hard_stop,Q005,negation,0.3125291152215463,0.6333333333333333,2,True,0.0,,False,,,1
+parse_hard_syn,Q005,negation,0.3125291152215463,0.6333333333333333,2,True,0.0,,False,,,1
+pop_w0.1,Q005,negation,0.3125291152215463,0.6333333333333333,2,True,0.0,,False,,,1
+pop_w0.2,Q005,negation,0.3125291152215463,0.6333333333333333,2,True,0.0,,False,,,1
+pop_w0.5,Q005,negation,0.3125291152215463,0.6333333333333333,2,True,0.0,,False,,,1
+pop_w0.2_stop,Q005,negation,0.3125291152215463,0.6333333333333333,2,True,0.0,,False,,,1
+pop_w0.2_syn,Q005,negation,0.3125291152215463,0.6333333333333333,2,True,0.0,,False,,,1
+popularity,Q006,negation,0.467122359745432,0.4074074074074074,1,True,0.0,,False,,action,1
+bm25,Q006,negation,0.0,0.0,1031,True,0.2,,False,,action,1
+bm25_stop,Q006,negation,0.0,0.0,179,True,0.1,,False,,action,1
+parse_soft,Q006,negation,0.0,0.0,118,True,0.0,,False,,action,1
+parse_hard,Q006,negation,0.0,0.0,118,True,0.0,,False,,action,1
+parse_hard_stop,Q006,negation,0.0,0.0,118,True,0.0,,False,,action,1
+parse_hard_syn,Q006,negation,0.0,0.0,118,True,0.0,,False,,action,1
+pop_w0.1,Q006,negation,0.0,0.0,112,True,0.0,,False,,action,1
+pop_w0.2,Q006,negation,0.0,0.037037037037037035,99,True,0.0,,False,,action,1
+pop_w0.5,Q006,negation,0.0,0.037037037037037035,71,True,0.0,,False,,action,1
+pop_w0.2_stop,Q006,negation,0.0,0.037037037037037035,99,True,0.0,,False,,action,1
+pop_w0.2_syn,Q006,negation,0.0,0.037037037037037035,99,True,0.0,,False,,action,1
+popularity,Q007,theme,0.0,0.09090909090909091,56,False,,,False,,scary spooky season,0
+bm25,Q007,theme,0.0,0.0,223,False,,,False,,scary spooky season,0
+bm25_stop,Q007,theme,0.0,0.0,175,False,,,False,,scary spooky season,0
+parse_soft,Q007,theme,0.0,0.09090909090909091,11,False,,,False,,scary spooky season,0
+parse_hard,Q007,theme,0.0,0.09090909090909091,11,False,,,False,,scary spooky season,0
+parse_hard_stop,Q007,theme,0.0,0.09090909090909091,11,False,,,False,,scary spooky season,0
+parse_hard_syn,Q007,theme,0.0,0.18181818181818182,31,False,,,False,,scary spooky season,0
+pop_w0.1,Q007,theme,0.0,0.6363636363636364,11,False,,,False,,scary spooky season,0
+pop_w0.2,Q007,theme,0.06943122193677727,0.7272727272727273,8,False,,,False,,scary spooky season,0
+pop_w0.5,Q007,theme,0.07839826897867533,0.7272727272727273,6,False,,,False,,scary spooky season,0
+pop_w0.2_stop,Q007,theme,0.06943122193677727,0.7272727272727273,8,False,,,False,,scary spooky season,0
+pop_w0.2_syn,Q007,theme,0.0,0.6363636363636364,25,False,,,False,,scary spooky season,0
+popularity,Q008,negation,0.0,0.0,248,False,,,False,,,0
+bm25,Q008,negation,0.0,0.0,909,False,,,False,,,0
+bm25_stop,Q008,negation,0.0,0.0,909,False,,,False,,,0
+parse_soft,Q008,negation,0.0,0.0,248,False,,,False,,,0
+parse_hard,Q008,negation,0.0,0.0,248,False,,,False,,,0
+parse_hard_stop,Q008,negation,0.0,0.0,248,False,,,False,,,0
+parse_hard_syn,Q008,negation,0.0,0.0,248,False,,,False,,,0
+pop_w0.1,Q008,negation,0.0,0.0,248,False,,,False,,,0
+pop_w0.2,Q008,negation,0.0,0.0,248,False,,,False,,,0
+pop_w0.5,Q008,negation,0.0,0.0,248,False,,,False,,,0
+pop_w0.2_stop,Q008,negation,0.0,0.0,248,False,,,False,,,0
+pop_w0.2_syn,Q008,negation,0.0,0.0,248,False,,,False,,,0
+popularity,Q009,theme,0.0,0.5,42,False,,,False,,mystery horror,0
+bm25,Q009,theme,0.0,0.0,807,False,,,False,,mystery horror,0
+bm25_stop,Q009,theme,0.0,0.0,199,False,,,False,,mystery horror,0
+parse_soft,Q009,theme,0.0,0.16666666666666666,25,False,,,False,,mystery horror,0
+parse_hard,Q009,theme,0.0,0.16666666666666666,25,False,,,False,,mystery horror,0
+parse_hard_stop,Q009,theme,0.0,0.16666666666666666,25,False,,,False,,mystery horror,0
+parse_hard_syn,Q009,theme,0.0,0.16666666666666666,25,False,,,False,,mystery horror,0
+pop_w0.1,Q009,theme,0.0,0.16666666666666666,23,False,,,False,,mystery horror,0
+pop_w0.2,Q009,theme,0.0,0.16666666666666666,21,False,,,False,,mystery horror,0
+pop_w0.5,Q009,theme,0.08747171410140821,0.16666666666666666,10,False,,,False,,mystery horror,0
+pop_w0.2_stop,Q009,theme,0.0,0.16666666666666666,21,False,,,False,,mystery horror,0
+pop_w0.2_syn,Q009,theme,0.0,0.16666666666666666,21,False,,,False,,mystery horror,0
+popularity,Q010,multi-constraint,0.0,0.0,410,False,,,True,0.2,,0
+bm25,Q010,multi-constraint,0.0,0.0,1529,False,,,True,0.2,,0
+bm25_stop,Q010,multi-constraint,0.0,0.0,1529,False,,,True,0.2,,0
+parse_soft,Q010,multi-constraint,0.0,0.0,260,False,,,True,1.0,,0
+parse_hard,Q010,multi-constraint,0.0,0.0,260,False,,,True,1.0,,0
+parse_hard_stop,Q010,multi-constraint,0.0,0.0,260,False,,,True,1.0,,0
+parse_hard_syn,Q010,multi-constraint,0.0,0.0,260,False,,,True,1.0,,0
+pop_w0.1,Q010,multi-constraint,0.0,0.0,260,False,,,True,1.0,,0
+pop_w0.2,Q010,multi-constraint,0.0,0.0,260,False,,,True,1.0,,0
+pop_w0.5,Q010,multi-constraint,0.0,0.0,260,False,,,True,1.0,,0
+pop_w0.2_stop,Q010,multi-constraint,0.0,0.0,260,False,,,True,1.0,,0
+pop_w0.2_syn,Q010,multi-constraint,0.0,0.0,260,False,,,True,1.0,,0
+popularity,Q011,multi-constraint,0.0,0.0,128,False,,,False,,shoujo,0
+bm25,Q011,multi-constraint,0.0,0.0,840,False,,,False,,shoujo,0
+bm25_stop,Q011,multi-constraint,0.0,0.0,113,False,,,False,,shoujo,0
+parse_soft,Q011,multi-constraint,0.0,0.0,113,False,,,False,,shoujo,0
+parse_hard,Q011,multi-constraint,0.0,0.0,113,False,,,False,,shoujo,0
+parse_hard_stop,Q011,multi-constraint,0.0,0.0,113,False,,,False,,shoujo,0
+parse_hard_syn,Q011,multi-constraint,0.0,0.0,113,False,,,False,,shoujo,0
+pop_w0.1,Q011,multi-constraint,0.0,0.0,163,False,,,False,,shoujo,0
+pop_w0.2,Q011,multi-constraint,0.0,0.0,163,False,,,False,,shoujo,0
+pop_w0.5,Q011,multi-constraint,0.0,0.0,163,False,,,False,,shoujo,0
+pop_w0.2_stop,Q011,multi-constraint,0.0,0.0,163,False,,,False,,shoujo,0
+pop_w0.2_syn,Q011,multi-constraint,0.0,0.0,163,False,,,False,,shoujo,0
+popularity,Q012,negation,0.0,0.0,459,True,0.1,,False,,,1
+bm25,Q012,negation,0.0,0.0,1999,True,0.7,,False,,,1
+bm25_stop,Q012,negation,0.0,0.0,1999,True,0.7,,False,,,1
+parse_soft,Q012,negation,0.0,0.0,402,True,0.0,,False,,,1
+parse_hard,Q012,negation,0.0,0.0,402,True,0.0,,False,,,1
+parse_hard_stop,Q012,negation,0.0,0.0,402,True,0.0,,False,,,1
+parse_hard_syn,Q012,negation,0.0,0.0,402,True,0.0,,False,,,1
+pop_w0.1,Q012,negation,0.0,0.0,402,True,0.0,,False,,,1
+pop_w0.2,Q012,negation,0.0,0.0,402,True,0.0,,False,,,1
+pop_w0.5,Q012,negation,0.0,0.0,402,True,0.0,,False,,,1
+pop_w0.2_stop,Q012,negation,0.0,0.0,402,True,0.0,,False,,,1
+pop_w0.2_syn,Q012,negation,0.0,0.0,402,True,0.0,,False,,,1
+popularity,Q013,theme,0.0,0.46153846153846156,11,False,,,False,,time travel,0
+bm25,Q013,theme,0.0,0.0,108,False,,,False,,time travel,0
+bm25_stop,Q013,theme,0.0,0.07692307692307693,58,False,,,False,,time travel,0
+parse_soft,Q013,theme,0.0,0.07692307692307693,58,False,,,False,,time travel,0
+parse_hard,Q013,theme,0.0,0.07692307692307693,58,False,,,False,,time travel,0
+parse_hard_stop,Q013,theme,0.0,0.07692307692307693,58,False,,,False,,time travel,0
+parse_hard_syn,Q013,theme,0.0,0.07692307692307693,58,False,,,False,,time travel,0
+pop_w0.1,Q013,theme,0.0,0.07692307692307693,44,False,,,False,,time travel,0
+pop_w0.2,Q013,theme,0.0,0.07692307692307693,25,False,,,False,,time travel,0
+pop_w0.5,Q013,theme,0.0,0.15384615384615385,12,False,,,False,,time travel,0
+pop_w0.2_stop,Q013,theme,0.0,0.07692307692307693,25,False,,,False,,time travel,0
+pop_w0.2_syn,Q013,theme,0.0,0.07692307692307693,25,False,,,False,,time travel,0
+popularity,Q014,negation,0.0,0.041666666666666664,100,True,0.0,,False,,romance,1
+bm25,Q014,negation,0.0,0.0,337,True,0.0,,False,,romance,1
+bm25_stop,Q014,negation,0.0,0.0,6322,True,0.0,,False,,romance,1
+parse_soft,Q014,negation,0.0,0.0,843,True,0.0,,False,,romance,1
+parse_hard,Q014,negation,0.0,0.0,113,True,0.0,,False,,romance,1
+parse_hard_stop,Q014,negation,0.0,0.0,113,True,0.0,,False,,romance,1
+parse_hard_syn,Q014,negation,0.0,0.0,113,True,0.0,,False,,romance,1
+pop_w0.1,Q014,negation,0.0,0.041666666666666664,94,True,0.0,,False,,romance,1
+pop_w0.2,Q014,negation,0.0,0.041666666666666664,94,True,0.0,,False,,romance,1
+pop_w0.5,Q014,negation,0.0,0.041666666666666664,92,True,0.0,,False,,romance,1
+pop_w0.2_stop,Q014,negation,0.0,0.041666666666666664,94,True,0.0,,False,,romance,1
+pop_w0.2_syn,Q014,negation,0.0,0.041666666666666664,94,True,0.0,,False,,romance,1
+popularity,Q015,negation,0.0,0.125,88,True,0.2,,False,,wholesome comfort,1
+bm25,Q015,negation,0.0,0.0,408,True,0.3,,False,,wholesome comfort,1
+bm25_stop,Q015,negation,0.0,0.0,1717,True,0.3,,False,,wholesome comfort,1
+parse_soft,Q015,negation,0.0,0.0,2463,True,0.0,,False,,wholesome comfort,1
+parse_hard,Q015,negation,0.0,0.0,2462,True,0.0,,False,,wholesome comfort,1
+parse_hard_stop,Q015,negation,0.0,0.0,2462,True,0.0,,False,,wholesome comfort,1
+parse_hard_syn,Q015,negation,0.0,0.0,2529,True,0.0,,False,,wholesome comfort,1
+pop_w0.1,Q015,negation,0.0,0.125,78,True,0.0,,False,,wholesome comfort,1
+pop_w0.2,Q015,negation,0.0,0.125,78,True,0.0,,False,,wholesome comfort,1
+pop_w0.5,Q015,negation,0.0,0.125,78,True,0.0,,False,,wholesome comfort,1
+pop_w0.2_stop,Q015,negation,0.0,0.125,78,True,0.0,,False,,wholesome comfort,1
+pop_w0.2_syn,Q015,negation,0.0,0.0,142,True,0.0,,False,,wholesome comfort,1
+popularity,Q016,negation,0.0,0.058823529411764705,36,True,0.1,,False,,sports talented protagonist,1
+bm25,Q016,negation,0.0,0.0,379,True,0.3,,False,,sports talented protagonist,1
+bm25_stop,Q016,negation,0.0,0.0,221,True,0.0,,False,,sports talented protagonist,1
+parse_soft,Q016,negation,0.0,0.058823529411764705,59,True,0.0,,False,,sports talented protagonist,1
+parse_hard,Q016,negation,0.0,0.058823529411764705,59,True,0.0,,False,,sports talented protagonist,1
+parse_hard_stop,Q016,negation,0.0,0.058823529411764705,43,True,0.0,,False,,sports talented protagonist,1
+parse_hard_syn,Q016,negation,0.0,0.058823529411764705,43,True,0.0,,False,,sports talented protagonist,1
+pop_w0.1,Q016,negation,0.0,0.058823529411764705,54,True,0.0,,False,,sports talented protagonist,1
+pop_w0.2,Q016,negation,0.0,0.058823529411764705,47,True,0.0,,False,,sports talented protagonist,1
+pop_w0.5,Q016,negation,0.0,0.058823529411764705,33,True,0.0,,False,,sports talented protagonist,1
+pop_w0.2_stop,Q016,negation,0.0,0.058823529411764705,36,True,0.0,,False,,sports talented protagonist,1
+pop_w0.2_syn,Q016,negation,0.0,0.058823529411764705,36,True,0.0,,False,,sports talented protagonist,1
+popularity,Q017,theme,0.0,0.0,294,True,0.2,,False,,relaxing fluffy sweet humor,1
+bm25,Q017,theme,0.0,0.0,1160,True,0.0,,False,,relaxing fluffy sweet humor,1
+bm25_stop,Q017,theme,0.0,0.0,303,True,0.0,,False,,relaxing fluffy sweet humor,1
+parse_soft,Q017,theme,0.0,0.0,360,True,0.0,,False,,relaxing fluffy sweet humor,1
+parse_hard,Q017,theme,0.0,0.0,360,True,0.0,,False,,relaxing fluffy sweet humor,1
+parse_hard_stop,Q017,theme,0.0,0.0,360,True,0.0,,False,,relaxing fluffy sweet humor,1
+parse_hard_syn,Q017,theme,0.0,0.0,186,True,0.0,,False,,relaxing fluffy sweet humor,1
+pop_w0.1,Q017,theme,0.0,0.0,310,True,0.0,,False,,relaxing fluffy sweet humor,1
+pop_w0.2,Q017,theme,0.0,0.0,310,True,0.0,,False,,relaxing fluffy sweet humor,1
+pop_w0.5,Q017,theme,0.0,0.0,310,True,0.0,,False,,relaxing fluffy sweet humor,1
+pop_w0.2_stop,Q017,theme,0.0,0.0,310,True,0.0,,False,,relaxing fluffy sweet humor,1
+pop_w0.2_syn,Q017,theme,0.0,0.0,139,True,0.0,,False,,relaxing fluffy sweet humor,1
+popularity,Q018,negation,0.0,0.0,204,True,0.0,,False,,overpowered main character,1
+bm25,Q018,negation,0.0,0.0,388,True,0.0,,False,,overpowered main character,1
+bm25_stop,Q018,negation,0.0,0.0,167,True,0.1,,False,,overpowered main character,1
+parse_soft,Q018,negation,0.0,0.0,157,True,0.0,,False,,overpowered main character,1
+parse_hard,Q018,negation,0.0,0.0,157,True,0.0,,False,,overpowered main character,1
+parse_hard_stop,Q018,negation,0.0,0.1,54,True,0.0,,False,,overpowered main character,1
+parse_hard_syn,Q018,negation,0.0,0.2,40,True,0.0,,False,,overpowered main character,1
+pop_w0.1,Q018,negation,0.0,0.0,127,True,0.0,,False,,overpowered main character,1
+pop_w0.2,Q018,negation,0.0,0.1,98,True,0.0,,False,,overpowered main character,1
+pop_w0.5,Q018,negation,0.0,0.1,67,True,0.0,,False,,overpowered main character,1
+pop_w0.2_stop,Q018,negation,0.0,0.0,198,True,0.0,,False,,overpowered main character,1
+pop_w0.2_syn,Q018,negation,0.0,0.2,33,True,0.0,,False,,overpowered main character,1
+popularity,Q019,negation,0.13032376591037065,0.5,4,True,0.0,0.0,False,,funny comedy,1
+bm25,Q019,negation,0.0,0.0,775,True,0.2,0.0,False,,funny comedy,1
+bm25_stop,Q019,negation,0.0,0.0,5650,True,0.0,0.0,False,,funny comedy,1
+parse_soft,Q019,negation,0.0,0.0,593,True,0.0,0.0,False,,funny comedy,1
+parse_hard,Q019,negation,0.0,0.0,594,True,0.0,0.0,False,,funny comedy,1
+parse_hard_stop,Q019,negation,0.0,0.0,594,True,0.0,0.0,False,,funny comedy,1
+parse_hard_syn,Q019,negation,0.0,0.0,643,True,0.0,0.0,False,,funny comedy,1
+pop_w0.1,Q019,negation,0.0,0.0,207,True,0.0,0.0,False,,funny comedy,1
+pop_w0.2,Q019,negation,0.0,0.0,203,True,0.0,0.0,False,,funny comedy,1
+pop_w0.5,Q019,negation,0.0,0.0,192,True,0.0,0.0,False,,funny comedy,1
+pop_w0.2_stop,Q019,negation,0.0,0.0,203,True,0.0,0.0,False,,funny comedy,1
+pop_w0.2_syn,Q019,negation,0.0,0.0,219,True,0.0,0.0,False,,funny comedy,1
+popularity,Q020,theme,0.0,0.2857142857142857,11,False,,,False,,wholesome feel adorable characters,0
+bm25,Q020,theme,0.0,0.0,591,False,,,False,,wholesome feel adorable characters,0
+bm25_stop,Q020,theme,0.0,0.0,399,False,,,False,,wholesome feel adorable characters,0
+parse_soft,Q020,theme,0.0,0.0,399,False,,,False,,wholesome feel adorable characters,0
+parse_hard,Q020,theme,0.0,0.0,399,False,,,False,,wholesome feel adorable characters,0
+parse_hard_stop,Q020,theme,0.0,0.0,1764,False,,,False,,wholesome feel adorable characters,0
+parse_hard_syn,Q020,theme,0.0,0.0,1754,False,,,False,,wholesome feel adorable characters,0
+pop_w0.1,Q020,theme,0.0,0.0,374,False,,,False,,wholesome feel adorable characters,0
+pop_w0.2,Q020,theme,0.0,0.0,334,False,,,False,,wholesome feel adorable characters,0
+pop_w0.5,Q020,theme,0.0,0.0,154,False,,,False,,wholesome feel adorable characters,0
+pop_w0.2_stop,Q020,theme,0.0,0.0,127,False,,,False,,wholesome feel adorable characters,0
+pop_w0.2_syn,Q020,theme,0.0,0.0,211,False,,,False,,wholesome feel adorable characters,0

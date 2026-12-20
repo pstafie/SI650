@@ -1,0 +1,16 @@
+qid,query_text,type,anime_ids
+Q101,Anime about solving murder mysteries,Baseline,0
+Q102,Short fantasy anime with fewer than 20 episodes,Multi-constraint,0
+Q103,Psychological anime without gore,Negation,0
+Q104,Cozy anime about everyday life,Abstract / vibe,0
+Q105,Romance anime without a love triangle,Negation,0
+Q106,Dark fantasy anime with sympathetic villains,Character traits,0
+Q107,Mecha anime about the horrors of war,Genre and theme,0
+Q108,Anime about making friends without romance,Negation,0
+Q109,Martial arts anime without supernatural powers,Negation,0
+Q110,Comedy anime with no romance and no violence,Double negation,0
+Q111,Mind-bending anime about time travel,Abstract / multi-constraint,0
+Q112,Fantasy anime with an unbeatable main character,Abstract wording / character trait,0
+Q113,Heartwarming school anime without fan service,Abstract wording / negation,0
+Q114,Horror anime without excessive gore or sexual content,Multiple negations,0
+Q115,Sports anime with 12 episodes and no romance,"Multi-constraint: genre, episode count, negation",0
